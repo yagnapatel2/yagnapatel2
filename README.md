@@ -50,14 +50,6 @@
 
 ---
 
-## 🔹 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yagnapatel2&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yagnapatel2&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ## 🔹 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-yagnapatel2-181717?style=for-the-badge&logo=github)](https://github.com/yagnapatel2)
