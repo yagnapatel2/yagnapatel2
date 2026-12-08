@@ -49,9 +49,7 @@
 
 ---
 
-## 🔹 Connect With Me
-
-## Connect With Me
+##🔹 Connect With Me
 
 <p align="left">
 <a href="https://github.com/yagnapatel2"><img src="https://skillicons.dev/icons?i=github" width="35" alt="GitHub"/></a>&nbsp;&nbsp;
