@@ -1,4 +1,4 @@
-# Hey <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">, I'm Yagna Patel!
+# Hey <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">, I'm Yagna!
 
 ### AI Engineering | Generative AI | Machine Learning | Data Engineering | Software Engineering
 
@@ -41,11 +41,11 @@
 
 ## 🔹 Areas of Interest
 
-- AI Research & Engineering
-- Large Language Models
-- Multi-Agent Systems
-- Computer Vision & Deep Learning
-- Scalable AI Infrastructure
+- **AI Research & Engineering**
+- **Large Language Models**
+- **Multi-Agent Systems**
+- **Computer Vision & Deep Learning**
+- **Scalable AI Infrastructure**
 
 ---
 
