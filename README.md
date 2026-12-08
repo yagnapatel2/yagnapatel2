@@ -32,7 +32,6 @@
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 ## 🔹 Areas of Interest
-<img src="./assets/animated-divider.svg" width="100%" alt=""/>
 - **AI Research & Engineering**
 - **Large Language Models**
 - **Multi-Agent Systems**
@@ -42,7 +41,6 @@
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 ## 🔹 Connect With Me
-<img src="./assets/animated-divider.svg" width="100%" alt=""/>
 <p align="left">
 <a href="https://github.com/yagnapatel2"><img src="https://skillicons.dev/icons?i=github" width="35" alt="GitHub"/></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/patelyagna/"><img src="https://skillicons.dev/icons?i=linkedin" width="35" alt="LinkedIn"/></a>&nbsp;&nbsp;
