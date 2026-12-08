@@ -52,9 +52,15 @@
 
 ## 🔹 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yagnapatel2)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/patelyagna/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patel.yagna@northeastern.edu)
+<a href="https://github.com/yagnapatel2">
+  <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/YOUR-USERNAME/">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/>
+</a>
+<a href="mailto:patel.yagna@northeastern.edu">
+  <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Email"/>
+</a>
 
 ---
 
