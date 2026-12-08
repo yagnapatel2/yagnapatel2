@@ -52,11 +52,9 @@
 
 ---
 
-## 🔹 Development Activity
+## 🔹 Engineering Footprint
 
-**Contribution History:** [2026](./contributions/2026.svg) · [2025](./contributions/2025.svg) · [2024](./contributions/2024.svg)
-
-![2026 Contributions](./contributions/2026.svg)
+![GitHub Contributions](./profile-3d-contrib/profile-night-view.svg)
 
 ---
 
