@@ -57,8 +57,9 @@
 <p align="left">
 <a href="https://github.com/yagnapatel2"><img src="https://skillicons.dev/icons?i=github" width="35" alt="GitHub"/></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/YOUR-USERNAME/"><img src="https://skillicons.dev/icons?i=linkedin" width="35" alt="LinkedIn"/></a>&nbsp;&nbsp;
-<a href="mailto:patel.yagna@northeastern.edu"><img src="https://skillicons.dev/icons?i=gmail" width="35" alt="Email"/></a>
+<a href="mailto:patel.yagna@northeastern.edu"><img src="https://go-skill-icons.vercel.app/api/icons?i=outlook" width="35" alt="Outlook"/></a>
 </p>
+
 
 ---
 *Building intelligent systems that solve real-world problems.*
