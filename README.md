@@ -53,15 +53,16 @@
 ## 🔹 Connect With Me
 
 <a href="https://github.com/yagnapatel2">
-  <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub"/>
+  <img src="https://skillicons.dev/icons?i=github" width="50" alt="GitHub"/>
 </a>
+
 <a href="https://www.linkedin.com/in/YOUR-USERNAME/">
-  <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/>
+  <img src="https://skillicons.dev/icons?i=linkedin" width="50" alt="LinkedIn"/>
 </a>
+
 <a href="mailto:patel.yagna@northeastern.edu">
-  <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Email"/>
+  <img src="https://skillicons.dev/icons?i=gmail" width="50" alt="Email"/>
 </a>
 
 ---
-
 *Building intelligent systems that solve real-world problems.*
