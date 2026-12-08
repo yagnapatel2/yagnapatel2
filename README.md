@@ -40,18 +40,24 @@ AI-powered computer vision and intelligent systems project focused on visual per
 
 **Status:** In Development
 
-#### 📊 FinPilot AI
-An agentic AI-powered financial intelligence system designed to transform structured financial data and unstructured documents into actionable financial insights.
+#### 📊 [FinPilotAI](https://github.com/Ishita1327/FinPilotAI)
 
-- Designing a multi-agent architecture with seven specialized AI agents.
-- Integrating Snowflake for structured financial data storage, processing, and analysis.
-- Implementing Retrieval-Augmented Generation (RAG) for financial document retrieval and contextual reasoning.
-- Leveraging Model Context Protocol (MCP) for standardized AI agent and tool integration.
-- Analyzing expenses, budgets, cash flow, subscriptions, and historical investment data.
-- Designing scalable data pipelines and financial data models.
-- Exploring cloud-based AI orchestration and deployment using Google Cloud Platform.
+A local-first, multi-agent financial intelligence platform engineered to transform fragmented financial data and unstructured documents into reliable, actionable insights.
 
-**Tech Stack:** Python · Snowflake · GCP · Agentic AI · RAG · MCP · SQL · DuckDB
+- Engineered a multi-agent architecture with **6 specialized AI agents, 1 central orchestrator, and 21 analytical tools**.
+- Developed data engineering pipelines for structured and unstructured financial data using **DuckDB, SQL, Python, and Pandas**.
+- Implemented **Kimball dimensional modeling**, integrating 11 tables, 5 schemas, and 806 financial transactions.
+- Developed a **Retrieval-Augmented Generation (RAG)** pipeline using BM25 retrieval, Gemini, evidence selection, and citation validation.
+- Integrated **Model Context Protocol (MCP)** for standardized client-server tool execution.
+- Implemented deterministic intent routing, parameter validation, and reproducible financial calculations.
+- Developed 9 interactive dashboard pages covering expenses, budgets, subscriptions, financial risk, investments, and document intelligence.
+- Validated system functionality through 49 automated regression and integration tests.
+
+**Tech Stack:** Python · DuckDB · SQL · Pandas · Gemini · MCP SDK · RAG · BM25 · Streamlit · pypdf
+
+**Engineering Metrics:** 49/49 Tests Passed · 21 Analytical Tools · 806 Transactions · 68 Document Chunks
+
+**Status:** Completed Academic Project
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
