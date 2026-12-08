@@ -49,7 +49,7 @@
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
-### 🔹 Engineering Footprint
+### 🔹 Developer Impact
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
