@@ -54,8 +54,12 @@
 
 ## 🔹 Engineering Footprint
 
-![GitHub Contributions](./profile-3d-contrib/profile-night-view.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg">
+  <img alt="GitHub Contributions" src="./profile-3d-contrib/profile-green.svg" width="100%">
+</picture>
 
 ---
 
-*Building intelligent systems that solve real-world problems.*
+**Building intelligent systems that solve real-world problems.**
