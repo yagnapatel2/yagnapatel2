@@ -26,17 +26,32 @@
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 ### 🔹 Featured Projects
- #### 🧠 NeuroSync AI
-Computer vision and intelligent systems project focused on AI-driven visual perception.
 
-**Tech Stack:** Python · PyTorch · OpenCV · MediaPipe
+#### 🧠 NeuroSync AI
+AI-powered computer vision and intelligent systems project focused on visual perception, human-machine interaction, and real-time intelligence.
+
+- Developing computer vision pipelines for real-time visual processing and analysis.
+- Integrating deep learning models with visual detection and tracking capabilities.
+- Exploring intelligent human-machine interaction through AI-driven perception.
+- Designing modular and scalable AI components for future system integration.
+- Exploring hardware-accelerated inference using Apple Metal Performance Shaders (MPS).
+
+**Tech Stack:** Python · PyTorch · OpenCV · MediaPipe · NumPy · MPS
 
 **Status:** In Development
 
- #### 📊 FinPilot AI
-Multi-agent financial intelligence system designed to analyze financial data, retrieve document insights, and generate personalized financial intelligence.
+#### 📊 FinPilot AI
+An agentic AI-powered financial intelligence system designed to transform structured financial data and unstructured documents into actionable financial insights.
 
-**Tech Stack:** Snowflake · GCP · Agentic AI · RAG · MCP
+- Designing a multi-agent architecture with seven specialized AI agents.
+- Integrating Snowflake for structured financial data storage, processing, and analysis.
+- Implementing Retrieval-Augmented Generation (RAG) for financial document retrieval and contextual reasoning.
+- Leveraging Model Context Protocol (MCP) for standardized AI agent and tool integration.
+- Analyzing expenses, budgets, cash flow, subscriptions, and historical investment data.
+- Designing scalable data pipelines and financial data models.
+- Exploring cloud-based AI orchestration and deployment using Google Cloud Platform.
+
+**Tech Stack:** Python · Snowflake · GCP · Agentic AI · RAG · MCP · SQL · DuckDB
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
