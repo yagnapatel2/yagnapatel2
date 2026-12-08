@@ -4,10 +4,12 @@
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
-- 🎓 Graduate student **@Northeastern University.**
-- 💡 Developing intelligent solutions using **Artificial Intelligence** and **Machine Learning**.
-- 🔭 Working on **Agentic AI**, **RAG**, **Computer Vision**, **Intelligent Systems** and **Robotics**.
-- 🌱 Exploring **Deep Learning**, **LLMs**, **MCP** and **AI Infrastructure**.
+- 🎓 Graduate student at **Northeastern University**.
+- 💡 Building intelligent, scalable solutions powered by **AI and Machine Learning**.
+- 🔭 Engineering **Agentic AI Systems**, **RAG Architectures**, **Computer Vision** and **Robotics**.
+- 🌱 Exploring **Deep Learning**, **Large Language Models**, **MCP** and **AI Infrastructure**.
+- ⚡ Interested in transforming AI research into practical, high-impact engineering solutions.
+- 📍 Based in Boston, Massachusetts, USA.
   
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
