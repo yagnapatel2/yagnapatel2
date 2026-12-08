@@ -61,7 +61,7 @@
 </a>
 
 <a href="mailto:patel.yagna@northeastern.edu">
-  <img src="https://skillicons.dev/icons?i=mail" width="50" alt="Email"/>
+  <img src="https://skillicons.dev/icons?i=outlook" width="50" alt="Email"/>
 </a>
 
 ---
