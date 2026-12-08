@@ -1,6 +1,6 @@
 # Hey 👋, I'm Yagna Patel!
 
-### AI Engineering | Generative AI | Machine Learning | Data Engineering
+### AI Engineering | Generative AI | Machine Learning | Data Engineering | Software Engineering
 
 ---
 
@@ -38,7 +38,6 @@
 
 - **📊 FinPilot AI** — Multi-agent financial intelligence system integrating Snowflake, RAG, MCP and Generative AI.
 
-- **🤖 [Building Agentic Systems](https://github.com/yagnapatel2/Building_Agentic_Systems)** — Agentic AI development and experimentation.
 
 ---
 
