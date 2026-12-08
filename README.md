@@ -51,12 +51,13 @@
 
 ### 🔹 Developer Impact
 
+### 🔹 Engineering Impact
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg">
   <img alt="GitHub Contributions" src="./profile-3d-contrib/profile-green.svg" width="100%">
 </picture>
-
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 **Building intelligent systems that solve real-world problems.**
