@@ -6,10 +6,10 @@
 
 - 🎓 Graduate student **@Northeastern University.**
 - 💡 Passionate about **Artificial Intelligence** and **Machine Learning**
-- 🔭 Working on **Agentic AI**, **RAG** and **Computer Vision**, **intelligence Systems**, **Robotics**
-- 🌱 Exploring** Deep Learning**, **LLMs**, **MCP** and **AI Infrastructure**
-- 📍 Boston, Massachusetts, USA
-
+- 💡 Developing intelligent solutions using **Artificial Intelligence** and **Machine Learning**.
+- 🔭 Working on **Agentic AI**, **RAG**, **Computer Vision**, **Intelligent Systems** and **Robotics**.
+- 🌱 Exploring **Deep Learning**, **LLMs**, **MCP** and **AI Infrastructure**.
+  
 ---
 
 ## 🔹 Technical Skills
