@@ -14,7 +14,11 @@
 
 ## 🔹 Technical Skills
 
-[![Technical Skills](https://go-skill-icons.vercel.app/api/icons?i=python,pytorch,opencv,numpy,langchain,gemini,gcp,snowflake,duckdb,mysql,git,github,vscode&theme=dark&perline=15)](https://go-skill-icons.vercel.app)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python,pytorch,opencv,numpy,langchain,gemini,gcp,snowflake,duckdb,mysql,git,github,vscode&theme=dark&perline=15">
+  <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python,pytorch,opencv,numpy,langchain,gemini,gcp,snowflake,duckdb,mysql,git,github,vscode&theme=light&perline=15">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,pytorch,opencv,numpy,langchain,gemini,gcp,snowflake,duckdb,mysql,git,github,vscode&theme=light&perline=15" alt="Technical Skills">
+</picture>
 
 `Agentic AI` · `RAG` · `MCP` · `LangGraph` · `MediaPipe` · `SQL`
 
@@ -46,6 +50,7 @@
 <a href="mailto:patel.yagna@northeastern.edu"><img src="https://go-skill-icons.vercel.app/api/icons?i=outlook" width="35" alt="Outlook"/></a>
 </p>
 
+---
 
 ## Development Activity
 
