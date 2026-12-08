@@ -28,6 +28,8 @@
 
 [![Cloud Skills](https://skillicons.dev/icons?i=gcp)](https://skillicons.dev)
 
+[![Cloud Skills](https://go-skill-icons.vercel.app/api/icons?i=gcp,snowflake&theme=dark)](https://go-skill-icons.vercel.app)
+
 `Snowflake` `DuckDB` `SQL`
 
 ---
