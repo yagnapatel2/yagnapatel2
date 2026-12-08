@@ -58,4 +58,4 @@
 </picture>
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
-**Building intelligent systems that solve real-world problems.**
+**Engineering intelligence. Building scalable systems. Solving real-world challenges.**
