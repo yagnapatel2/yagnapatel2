@@ -58,5 +58,11 @@
 </p>
 
 
+## Development Activity
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yagnapatel2&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Activity"/>
+</p>
 ---
+
 *Building intelligent systems that solve real-world problems.*
