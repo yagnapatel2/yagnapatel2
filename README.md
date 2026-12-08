@@ -2,7 +2,7 @@
 
 ### AI Engineer | Applied ML | Data Engineering | Intelligent Software Systems
 
----
+<img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 - 🎓 Graduate student **@Northeastern University.**
 - 💡 Passionate about **Artificial Intelligence** and **Machine Learning**
@@ -10,7 +10,7 @@
 - 🔭 Working on **Agentic AI**, **RAG**, **Computer Vision**, **Intelligent Systems** and **Robotics**.
 - 🌱 Exploring **Deep Learning**, **LLMs**, **MCP** and **AI Infrastructure**.
   
----
+<img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 ## 🔹 Technical Skills
 
@@ -22,7 +22,7 @@
 
 `Agentic AI` · `RAG` · `MCP` · `LangGraph` · `MediaPipe` · `SQL`
 
----
+<img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 ## 🔹 Featured Projects
 
@@ -30,7 +30,7 @@
 - **📊 FinPilot AI** — Multi-agent financial intelligence system integrating Snowflake, RAG, MCP and Generative AI.
 
 
----
+<img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 ## 🔹 Areas of Interest
 
@@ -40,7 +40,7 @@
 - **Computer Vision & Deep Learning**
 - **Scalable AI Infrastructure**
 
----
+<img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 ## 🔹 Connect With Me
 
@@ -50,7 +50,7 @@
 <a href="mailto:patel.yagna@northeastern.edu"><img src="https://go-skill-icons.vercel.app/api/icons?i=outlook" width="35" alt="Outlook"/></a>
 </p>
 
----
+<img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 ## 🔹 Engineering Footprint
 
@@ -60,6 +60,6 @@
   <img alt="GitHub Contributions" src="./profile-3d-contrib/profile-green.svg" width="100%">
 </picture>
 
----
+<img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 **Building intelligent systems that solve real-world problems.**
