@@ -12,7 +12,7 @@
   
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
-## 🔹 Technical Skills
+### 🔹 Technical Skills
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python%2Cpytorch%2Copencv%2Cnumpy%2Clangchain%2Cgemini%2Cgcp%2Csnowflake%2Cduckdb%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=15">
   <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python%2Cpytorch%2Copencv%2Cnumpy%2Clangchain%2Cgemini%2Cgcp%2Csnowflake%2Cduckdb%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=light&perline=15">
@@ -23,14 +23,14 @@
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
-## 🔹 Featured Projects
+### 🔹 Featured Projects
 - **🧠 NeuroSync AI** — Computer vision and AI development using PyTorch, OpenCV and MediaPipe. (In development)
 - **📊 FinPilot AI** — Multi-agent financial intelligence system integrating Snowflake, RAG, MCP and Generative AI.
 
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
-## 🔹 Areas of Interest
+### 🔹 Areas of Interest
 - **AI Research & Engineering**
 - **Large Language Models**
 - **Multi-Agent Systems**
@@ -39,7 +39,7 @@
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
-## 🔹 Connect With Me
+### 🔹 Connect With Me
 <p align="left">
 <a href="https://github.com/yagnapatel2"><img src="https://skillicons.dev/icons?i=github" width="35" alt="GitHub"/></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/patelyagna/"><img src="https://skillicons.dev/icons?i=linkedin" width="35" alt="LinkedIn"/></a>&nbsp;&nbsp;
@@ -48,7 +48,7 @@
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
-## 🔹 Engineering Footprint
+### 🔹 Engineering Footprint
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
