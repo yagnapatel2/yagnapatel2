@@ -8,7 +8,7 @@
 - 💡 Building intelligent, scalable solutions powered by **AI and Machine Learning**.
 - 🔭 Engineering **Agentic AI Systems**, **RAG Architectures**, **Computer Vision** and **Robotics**.
 - 🌱 Exploring **Deep Learning**, **Large Language Models**, **MCP** and **AI Infrastructure**.
-- ⚡ Interested in transforming**AI**research into practical, high-impact engineering solutions.
+- ⚡ Interested in transforming **AI** research into practical, high-impact engineering solutions.
 - 📍 Based in **Boston, Massachusetts, USA.**
   
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
