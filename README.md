@@ -14,20 +14,9 @@
 
 ## 🔹 Technical Skills
 
-### Programming & Development
+[![Technical Skills](https://go-skill-icons.vercel.app/api/icons?i=python,pytorch,opencv,numpy,langchain,gemini,gcp,snowflake,duckdb,mysql,git,github,vscode&theme=dark&perline=15)](https://go-skill-icons.vercel.app)
 
-[![Skills](https://skillicons.dev/icons?i=python,git,github,vscode)](https://skillicons.dev)
-
-### Artificial Intelligence & Machine Learning
-
-[![AI Skills](https://skillicons.dev/icons?i=pytorch,opencv)](https://skillicons.dev)
-
-`LangGraph` `RAG` `MCP` `Gemini` `MediaPipe` `NumPy`
-
-### Cloud & Data Engineering
-[![Cloud Skills](https://go-skill-icons.vercel.app/api/icons?i=gcp,snowflake&theme=dark)](https://go-skill-icons.vercel.app)
-
-`Snowflake` `DuckDB` `SQL`
+`Agentic AI` · `RAG` · `MCP` · `LangGraph` · `MediaPipe` · `SQL`
 
 ---
 
