@@ -26,14 +26,14 @@
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 ### 🔹 Featured Projects
-#### 🧠 NeuroSync AI
+ #### 🧠 NeuroSync AI
 Computer vision and intelligent systems project focused on AI-driven visual perception.
 
 **Tech Stack:** Python · PyTorch · OpenCV · MediaPipe
 
 **Status:** In Development
 
-#### 📊 FinPilot AI
+ #### 📊 FinPilot AI
 Multi-agent financial intelligence system designed to analyze financial data, retrieve document insights, and generate personalized financial intelligence.
 
 **Tech Stack:** Snowflake · GCP · Agentic AI · RAG · MCP
