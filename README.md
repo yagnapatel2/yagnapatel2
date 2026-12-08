@@ -13,7 +13,6 @@
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 ## 🔹 Technical Skills
-<img src="./assets/animated-divider.svg" width="100%" alt=""/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python%2Cpytorch%2Copencv%2Cnumpy%2Clangchain%2Cgemini%2Cgcp%2Csnowflake%2Cduckdb%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=15">
   <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python%2Cpytorch%2Copencv%2Cnumpy%2Clangchain%2Cgemini%2Cgcp%2Csnowflake%2Cduckdb%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=light&perline=15">
