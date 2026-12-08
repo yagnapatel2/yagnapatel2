@@ -55,12 +55,14 @@ An agentic AI-powered financial intelligence system designed to transform struct
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
-### 🔹 Areas of Interest
-- **AI Research & Engineering**
-- **Large Language Models**
-- **Multi-Agent Systems**
-- **Computer Vision & Deep Learning**
-- **Scalable AI Infrastructure**
+### 🔹 Research & Engineering Interests
+
+- **Agentic Intelligence** — Autonomous Agents & Multi-Agent Architectures
+- **Generative AI** — Large Language Models & Contextual Reasoning
+- **Visual Intelligence** — Computer Vision & Deep Learning
+- **Embodied AI** — Robotics & Reinforcement Learning
+- **AI Infrastructure** — Scalable Computing & Distributed Systems
+- **Data Intelligence** — Modern Data Architectures & Engineering
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
