@@ -1,6 +1,6 @@
 # Hey <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">, I'm Yagna!
 
-### AI Engineering | Generative AI | Machine Learning | Data Engineering | Software Engineering
+### AI Engineer | Applied ML | Data Engineering | Intelligent Software Systems
 
 ---
 
