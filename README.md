@@ -52,6 +52,7 @@
 ### 🔹 Developer Impact
 
 ### 🔹 Engineering Impact
+### 🔹 Engineering Impact
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
