@@ -1,6 +1,6 @@
 # Hey <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">, I'm Yagna!
 
-### AI Engineer | Applied ML | Data Engineering | Intelligent Software Systems
+### AI Engineer | Applied ML | Data Engineering | Intelligent Software Systems | Northeastern University
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
