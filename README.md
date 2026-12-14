@@ -17,6 +17,35 @@
 
 <p align="left">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Cswift%2Cpytorch%2Ctensorflow%2Copencv%2Csklearn&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Cswift%2Cpytorch%2Ctensorflow%2Copencv%2Csklearn&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=py,cpp,swift,pytorch,tensorflow,opencv,sklearn&amp;theme=dark" height="48" alt="Programming and Machine Learning">
+  </picture>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas">
+  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48" alt="Hugging Face">
+  <img src="https://cdn.simpleicons.org/langchain/1C3C3C/7FC8FF" width="48" height="48" alt="LangChain">
+  <img src="https://cdn.simpleicons.org/langgraph/1C3C3C/7FC8FF" width="48" height="48" alt="LangGraph">
+  <img src="https://cdn.simpleicons.org/mediapipe/0097A7" width="48" height="48" alt="MediaPipe">
+</p>
+
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp%2Cmysql%2Cdocker%2Cgit%2Cgithub%2Cgithubactions%2Cvscode%2Cbash&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gcp%2Cmysql%2Cdocker%2Cgit%2Cgithub%2Cgithubactions%2Cvscode%2Cbash&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=gcp,mysql,docker,git,github,githubactions,vscode,bash&amp;theme=dark" height="48" alt="Cloud and Engineering Tools">
+  </picture>
+  <img src="https://cdn.simpleicons.org/snowflake/29B5E8" width="48" height="48" alt="Snowflake">
+  <img src="https://cdn.simpleicons.org/duckdb/000000/FFF000" width="48" height="48" alt="DuckDB">
+  <img src="https://cdn.simpleicons.org/mlflow/0194E2" width="48" height="48" alt="MLflow">
+  <img src="https://cdn.simpleicons.org/onnx/005CED" width="48" height="48" alt="ONNX">
+  <img src="https://img.shields.io/badge/Metal-555555?logo=apple&logoColor=white" height="32" alt="Apple Metal">
+</p>
+
+<img src="./assets/animated-divider.svg" width="100%" alt=""/>
+
+<!-- <p align="left">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Csklearn&amp;theme=dark">
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Csklearn&amp;theme=light">
     <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&amp;theme=dark" height="48" alt="AI and ML">
@@ -30,7 +59,7 @@
   </picture>
 </p>
 
-<img src="./assets/animated-divider.svg" width="100%" alt=""/>
+<img src="./assets/animated-divider.svg" width="100%" alt=""/> -->
 
 <!-- <p align="left">
   <picture>
