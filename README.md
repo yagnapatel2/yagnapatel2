@@ -30,10 +30,6 @@
   </picture>
 </p>
 
-`Agentic AI` · `RAG` · `MCP` · `LangGraph` · `MediaPipe` · `SQL`
-
-`Deep Learning` · `Computer Vision` · `LangChain` · `Gemini` · `Snowflake` · `DuckDB`
-
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
 <!-- <p align="left">
