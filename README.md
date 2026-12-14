@@ -27,6 +27,7 @@
 `Deep Learning` · `Computer Vision` · `LangChain` · `Gemini` · `Snowflake` · `DuckDB`
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
+
 ### 🔹 Featured Projects
 
 #### 🧠 NeuroSync
@@ -97,6 +98,7 @@ A local-first, multi-agent financial intelligence platform engineered to transfo
   <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg">
   <img alt="GitHub Contributions" src="./profile-3d-contrib/profile-green.svg" width="100%">
 </picture>
+
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
-**Engineering intelligence. Building scalable systems. Solving real-world challenges.**\
+**Engineering intelligence. Building scalable systems. Solving real-world challenges.**
