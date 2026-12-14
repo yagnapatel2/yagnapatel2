@@ -17,6 +17,27 @@
 
 <p align="left">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Csklearn&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Csklearn&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&amp;theme=dark" height="48" alt="AI and ML">
+  </picture>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp%2Cmysql%2Cgit%2Cgithub%2Cvscode%2Cbash&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gcp%2Cmysql%2Cgit%2Cgithub%2Cvscode%2Cbash&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=gcp,mysql,git,github,vscode,bash&amp;theme=dark" height="48" alt="Engineering Tools">
+  </picture>
+</p>
+
+`Agentic AI` · `RAG` · `MCP` · `LangGraph` · `MediaPipe` · `SQL`
+
+`Deep Learning` · `Computer Vision` · `LangChain` · `Gemini` · `Snowflake` · `DuckDB`
+
+<img src="./assets/animated-divider.svg" width="100%" alt=""/>
+
+<!-- <p align="left">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&theme=dark"/>
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&theme=light"/>
     <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&theme=dark" height="48" alt="AI and ML"/>
@@ -38,7 +59,7 @@
 
 `Deep Learning` · `Computer Vision` · `LangChain` · `Gemini` · `Snowflake` · `DuckDB`
 
-<img src="./assets/animated-divider.svg" width="100%" alt=""/>
+<img src="./assets/animated-divider.svg" width="100%" alt=""/> -->
 
 ### 🔹 Featured Projects
 
