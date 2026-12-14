@@ -16,16 +16,15 @@
 ### 🔹 Technical Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,gcp,mysql,git,github,vscode,bash&theme=dark&perline=10" alt="Technical Skills"/>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&theme=dark" height="48" alt="AI and ML"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas"/>
+  <img src="https://skillicons.dev/icons?i=gcp,mysql,git,github,vscode,bash&theme=dark" height="48" alt="Engineering Tools"/>
 </p>
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"/>
-</p>
+`Agentic AI` · `RAG` · `MCP` · `LangGraph` · `MediaPipe` · `SQL`
 
-`Agentic AI` · `RAG` · `MCP` · `LangGraph` · `MediaPipe` · `SQL` · `Deep Learning` · `Computer Vision` · `LangChain` · `Gemini` · `Snowflake` · `DuckDB`
+`Deep Learning` · `Computer Vision` · `LangChain` · `Gemini` · `Snowflake` · `DuckDB`
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
