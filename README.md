@@ -15,13 +15,17 @@
 
 ### 🔹 Technical Skills
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python,pytorch,opencv,numpy,pandas,scikitlearn,langchain,gemini,gcp,snowflake,duckdb,mysql,git,github,vscode,bash&theme=dark&perline=8">
-  <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python,pytorch,opencv,numpy,pandas,scikitlearn,langchain,gemini,gcp,snowflake,duckdb,mysql,git,github,vscode,bash&theme=light&perline=8">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,pytorch,opencv,numpy,pandas,scikitlearn,langchain,gemini,gcp,snowflake,duckdb,mysql,git,github,vscode,bash&theme=dark&perline=8" alt="Technical Skills">
-</picture>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,gcp,mysql,git,github,vscode,bash&theme=dark&perline=10" alt="Technical Skills"/>
+</p>
 
-`Agentic AI` · `RAG` · `MCP` · `LangGraph` · `MediaPipe` · `SQL` · `Deep Learning` · `Computer Vision`
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"/>
+</p>
+
+`Agentic AI` · `RAG` · `MCP` · `LangGraph` · `MediaPipe` · `SQL` · `Deep Learning` · `Computer Vision` · `LangChain` · `Gemini` · `Snowflake` · `DuckDB`
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
