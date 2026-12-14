@@ -75,9 +75,15 @@ A local-first, multi-agent financial intelligence platform engineered to transfo
 ### 🔹 Connect With Me
 
 <p align="left">
-<a href="https://github.com/yagnapatel2"><img src="https://skillicons.dev/icons?i=github" width="35" alt="GitHub"/></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/patelyagna/"><img src="https://skillicons.dev/icons?i=linkedin" width="35" alt="LinkedIn"/></a>&nbsp;&nbsp;
-<a href="mailto:patel.yagna@northeastern.edu"><img src="https://go-skill-icons.vercel.app/api/icons?i=outlook" width="35" alt="Outlook"/></a>
+  <a href="https://github.com/yagnapatel2">
+    <img src="https://skillicons.dev/icons?i=github" width="35" height="35" alt="GitHub"/>
+  </a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/patelyagna/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="35" height="35" alt="LinkedIn"/>
+  </a>&nbsp;&nbsp;
+  <a href="mailto:patel.yagna@northeastern.edu">
+    <img src="https://img.icons8.com/color/48/microsoft-outlook-2019.png" width="35" height="35" alt="Outlook"/>
+  </a>
 </p>
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
