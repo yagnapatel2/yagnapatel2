@@ -16,12 +16,12 @@
 ### 🔹 Technical Skills
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python%2Cpytorch%2Copencv%2Cnumpy%2Clangchain%2Cgemini%2Cgcp%2Csnowflake%2Cduckdb%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=15">
-  <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python%2Cpytorch%2Copencv%2Cnumpy%2Clangchain%2Cgemini%2Cgcp%2Csnowflake%2Cduckdb%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=light&perline=15">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,pytorch,opencv,numpy,langchain,gemini,gcp,snowflake,duckdb,mysql,git,github,vscode&theme=light&perline=15" alt="Technical Skills">
+  <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python,pytorch,opencv,numpy,pandas,sklearn,mediapipe,langchain,gemini,gcp,snowflake,duckdb,mysql,git,github,vscode,bash&theme=dark&perline=9">
+  <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python,pytorch,opencv,numpy,pandas,sklearn,mediapipe,langchain,gemini,gcp,snowflake,duckdb,mysql,git,github,vscode,bash&theme=light&perline=9">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,pytorch,opencv,numpy,pandas,sklearn,mediapipe,langchain,gemini,gcp,snowflake,duckdb,mysql,git,github,vscode,bash&theme=dark&perline=9" alt="Technical Skills">
 </picture>
 
-`Agentic AI` · `RAG` · `MCP` · `LangGraph` · `MediaPipe` · `SQL`
+`Agentic AI` · `RAG` · `MCP` · `LangGraph` · `SQL` · `Deep Learning` · `Computer Vision`
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
