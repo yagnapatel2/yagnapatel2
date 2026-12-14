@@ -17,8 +17,8 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&theme=dark" height="48" alt="AI and ML"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/deviconlatest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/deviconlatest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas"/>
   <img src="https://skillicons.dev/icons?i=gcp,mysql,git,github,vscode,bash&theme=dark" height="48" alt="Engineering Tools"/>
 </p>
 
@@ -27,7 +27,6 @@
 `Deep Learning` · `Computer Vision` · `LangChain` · `Gemini` · `Snowflake` · `DuckDB`
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
-
 ### 🔹 Featured Projects
 
 #### 🧠 NeuroSync
