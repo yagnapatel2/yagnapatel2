@@ -16,10 +16,22 @@
 ### 🔹 Technical Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&theme=dark" height="48" alt="AI and ML"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&theme=dark"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&theme=light"/>
+    <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn&theme=dark" height="48" alt="AI and ML"/>
+  </picture>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas"/>
-  <img src="https://skillicons.dev/icons?i=gcp,mysql,git,github,vscode,bash&theme=dark" height="48" alt="Engineering Tools"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original-wordmark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp,mysql,git,github,vscode,bash&theme=dark"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gcp,mysql,git,github,vscode,bash&theme=light"/>
+    <img src="https://skillicons.dev/icons?i=gcp,mysql,git,github,vscode,bash&theme=dark" height="48" alt="Engineering Tools"/>
+  </picture>
 </p>
 
 `Agentic AI` · `RAG` · `MCP` · `LangGraph` · `MediaPipe` · `SQL`
