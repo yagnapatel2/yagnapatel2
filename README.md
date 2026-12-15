@@ -88,7 +88,7 @@
 
 ### 🔹 Featured Projects
 
-#### 🧠 NeuroSync
+#### 🧠 [NeuroSync](https://github.com/yagnapatel2/NeuroSync)
 AI-powered computer vision and intelligent systems project focused on visual perception, human-machine interaction, and real-time intelligence.
 
 - Developing computer vision pipelines for real-time visual processing and analysis.
