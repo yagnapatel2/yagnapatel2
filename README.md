@@ -166,9 +166,9 @@ A local-first, multi-agent financial intelligence platform engineered to transfo
 ### 🔹 Developer Impact
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg">
-  <img alt="GitHub Contributions" src="./profile-3d-contrib/profile-green.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/engineering-signal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/engineering-signal-light.svg">
+  <img src="./assets/engineering-signal-dark.svg" width="100%" alt="Engineering Signal">
 </picture>
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
