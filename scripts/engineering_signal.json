@@ -1,0 +1,12 @@
+{
+  "snapshot": {"total": 87, "weeks": [], "date": "2026-12-14", "source": "Profile snapshot"},
+  "finpilot": {"tests": "49/49", "tools": "21", "transactions": "806"},
+  "neurosync": [
+    {"name": "Environment", "status": "Complete"},
+    {"name": "Vision pipeline", "status": "In progress"},
+    {"name": "Gesture models", "status": "Planned"},
+    {"name": "Fusion model", "status": "Planned"},
+    {"name": "Edge inference", "status": "Planned"},
+    {"name": "Evaluation", "status": "Planned"}
+  ]
+}
