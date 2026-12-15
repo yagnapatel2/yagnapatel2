@@ -1,0 +1,41 @@
+name: Update Engineering Pulse
+
+on:
+  schedule:
+    - cron: '37 11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: engineering-pulse
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Generate Engineering Pulse
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          IMPACT_TOKEN: ${{ secrets.IMPACT_TOKEN }}
+        run: python3 scripts/engineering_pulse.py
+
+      - name: Commit animated contribution graph
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/engineering-pulse-dark.svg
+          git add assets/engineering-pulse-light.svg
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Engineering Pulse"
+            git pull --rebase origin main
+            git push
+          fi
