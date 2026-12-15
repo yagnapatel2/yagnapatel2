@@ -178,12 +178,5 @@ A local-first, multi-agent financial intelligence platform engineered to transfo
 </picture>
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
-<!-- <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/engineering-signal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/engineering-signal-light.svg">
-  <img src="./assets/engineering-signal-dark.svg" width="100%" alt="Engineering Signal">
-</picture>
-
-<img src="./assets/animated-divider.svg" width="100%" alt=""/> -->
 
 **Engineering intelligence. Building scalable systems. Solving real-world challenges.**
