@@ -133,6 +133,18 @@ A local-first, multi-agent financial intelligence platform engineered to transfo
 
 <img src="./assets/animated-divider.svg" width="100%" alt=""/>
 
+### 🔹 Problem Solving & Algorithms
+
+<p align="center">
+  <a href="https://leetcode.com/u/patelyagna/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/YOUR_USERNAME?theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/YOUR_USERNAME?theme=light">
+    <img src="https://leetcard.jacoblin.cool/YOUR_USERNAME?theme=dark" alt="LeetCode Statistics">
+  </picture></a>
+</p>
+
+<img src="./assets/animated-divider.svg" width="100%" alt=""/>
+
 ### 🔹 Connect With Me
 
 <p align="Left">
