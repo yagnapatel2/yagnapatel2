@@ -12,18 +12,18 @@
 <text x="40" y="164" fill="#526172" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">Contributions · past year</text>
 <rect x="168" y="149" width="6" height="2" rx="1" fill="#d0d7de" stroke="none"/>
 <rect x="177" y="149" width="6" height="2" rx="1" fill="#d0d7de" stroke="none"/>
-<rect x="186" y="149" width="6" height="2" rx="1" fill="#d0d7de" stroke="none"/>
-<rect x="195" y="149" width="6" height="2" rx="1" fill="#087c9a" stroke="none"/>
+<rect x="186" y="149" width="6" height="2" rx="1" fill="#087c9a" stroke="none"/>
+<rect x="195" y="149" width="6" height="2" rx="1" fill="#d0d7de" stroke="none"/>
 <rect x="204" y="149" width="6" height="2" rx="1" fill="#d0d7de" stroke="none"/>
 <rect x="213" y="149" width="6" height="2" rx="1" fill="#d0d7de" stroke="none"/>
 <rect x="222" y="149" width="6" height="2" rx="1" fill="#d0d7de" stroke="none"/>
 <rect x="231" y="149" width="6" height="2" rx="1" fill="#d0d7de" stroke="none"/>
-<rect x="240" y="149" width="6" height="2" rx="1" fill="#d0d7de" stroke="none"/>
-<rect x="249" y="139" width="6" height="12" rx="1" fill="#087c9a" stroke="none"/>
-<rect x="258" y="113" width="6" height="38" rx="1" fill="#087c9a" stroke="none"/>
-<rect x="267" y="125" width="6" height="26" rx="1" fill="#087c9a" stroke="none"/>
+<rect x="240" y="139" width="6" height="12" rx="1" fill="#087c9a" stroke="none"/>
+<rect x="249" y="113" width="6" height="38" rx="1" fill="#087c9a" stroke="none"/>
+<rect x="258" y="125" width="6" height="26" rx="1" fill="#087c9a" stroke="none"/>
+<rect x="267" y="149" width="6" height="2" rx="1" fill="#d0d7de" stroke="none"/>
 <text x="273" y="164" fill="#526172" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" text-anchor="end">12 weeks</text>
-<text x="40" y="188" fill="#526172" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="400" text-anchor="start">GitHub API · 2026-12-19</text>
+<text x="40" y="188" fill="#526172" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="400" text-anchor="start">GitHub API · 2026-12-20</text>
 <text x="328" y="100" fill="#526172" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" text-anchor="start">02 / FINPILOTAI  ·  COMPLETED TEAM PROJECT</text>
 <text x="328" y="145" fill="#08783e" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="start">49/49</text>
 <text x="328" y="165" fill="#526172" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">Tests passed</text>
